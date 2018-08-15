@@ -18,6 +18,7 @@ Instructions are given for Windows 10 systems, but should work on any Linux or O
 gitogito
 
 `````
+Example output:
 
 `````MATLAB
 Notebook Tracking and Git Repository Information
