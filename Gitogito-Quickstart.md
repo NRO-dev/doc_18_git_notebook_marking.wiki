@@ -5,11 +5,10 @@ Instructions are given for Windows 10 systems, but should work on any Linux or O
 
 1. Install WinGit (default configurations, accessible from command line)
 
-
 # MATLAB
 
 ## Install
-1. Download file ```gitogito.m``` (or whole repository)
+1. Download file ```gitogito.m``` and store it under any repository
 2. Add path with ```gitogito.m``` to MATLAB path xxxxxx [link](https://mathworks.com)
 
 ## Quickstart
