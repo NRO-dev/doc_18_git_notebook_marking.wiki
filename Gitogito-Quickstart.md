@@ -12,7 +12,8 @@ Instructions are given for Windows 10 systems, but should work on any Linux or O
 2. Add path with ```gitogito.m``` to MATLAB path. [link](https://uk.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
 ## Quickstart
 1. Create a new live script within a git repository with a ```gitogito.m```.
-2. Run following code within the live editor (```Ctrl```+```Enter```):
+2. Change path to the repository.
+3. Run following code within the live editor (```Ctrl```+```Enter```):
 
 `````MATLAB
 gitogito
