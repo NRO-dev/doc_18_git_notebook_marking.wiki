@@ -8,7 +8,7 @@ Instructions are given for Windows 10 systems, but should work on any Linux or O
 # MATLAB
 
 ## Install
-1. Download file ```gitogito.m``` and store it in the same folder as any ```.git``` folder.
+1. Download file ```gitogito.m``` and store in any repository.
 2. Add path with ```gitogito.m``` to MATLAB path. [link](https://uk.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
 ## Quickstart
 1. Create a new live script within a git repository with a ```gitogito.m```.
